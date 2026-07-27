@@ -1,0 +1,42 @@
+{
+  "wafnuker": {
+    "target": "https://b0dj0x.cc",
+    "scanned": "2026-07-26T20:44:15.178060+00:00",
+    "waf_detected": [],
+    "target_info": {
+      "status": 200,
+      "server": "GitHub.com",
+      "cookies": []
+    },
+    "protection_test": [
+      {
+        "test": "SQL Injection",
+        "payload": "' OR '1'='1",
+        "status": 200,
+        "blocked": false,
+        "len_diff": 0
+      },
+      {
+        "test": "XSS",
+        "payload": "<script>alert(1)</script>",
+        "status": 200,
+        "blocked": false,
+        "len_diff": 0
+      },
+      {
+        "test": "Command Injection",
+        "payload": "; whoami",
+        "status": 200,
+        "blocked": false,
+        "len_diff": 0
+      },
+      {
+        "test": "Path Traversal",
+        "payload": "../../../etc/passwd",
+        "status": 200,
+        "blocked": false,
+        "len_diff": 0
+      }
+    ]
+  }
+}
